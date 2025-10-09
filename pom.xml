@@ -11,6 +11,7 @@
 	<groupId>com.doc</groupId>
 	<artifactId>doc</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<packaging>war</packaging>
 	<name>doc</name>
 	<description>Demo project for docker jenkins</description>
 	<url/>
