@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class HomeController {
 	
 	
-	@GetMapping
+	@GetMapping("/")
 	public ResponseEntity<?> home()
 	{
 		return new ResponseEntity("Helllo Weelcome...",HttpStatus.OK);
